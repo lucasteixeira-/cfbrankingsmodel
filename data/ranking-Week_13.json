@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-29T14:59:33.327Z",
+  "savedAt": "2026-11-29T15:05:38.182Z",
   "teams": [
     {
       "rank": 1,
@@ -75,15 +75,15 @@
     },
     {
       "rank": 13,
-      "team": "UCLA",
-      "conf": "Big Ten",
-      "record": "10-2"
-    },
-    {
-      "rank": 14,
       "team": "Alabama",
       "conf": "SEC",
       "record": "9-3"
+    },
+    {
+      "rank": 14,
+      "team": "UCLA",
+      "conf": "Big Ten",
+      "record": "10-2"
     },
     {
       "rank": 15,
